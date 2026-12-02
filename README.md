@@ -109,7 +109,7 @@ Permite consultar información de pacientes y organizar la información clínica
 </td>
 <td width="50%">
 
-**📋 [TAHU](https://github.com/lusalvi/lara-collab)**
+**📋 [SiPro](https://github.com/lusalvi/lara-collab)**
 
 Plataforma web para la gestión de proyectos y tareas de equipos de trabajo.
 Incluye tableros Kanban, tareas, prioridades, calendario y organización del trabajo por proyectos.
